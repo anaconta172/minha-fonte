@@ -1,2 +1,11 @@
-{"name": "Minha Fonte",
-  "downloads": []}
+{
+  "name": "Jogos Da Ana",
+  "downloads": [
+    {
+      "title": "Meu Jogo",
+      "uris": [
+        "https://site.com/arquivo.zip"
+      ]
+    }
+  ]
+}
